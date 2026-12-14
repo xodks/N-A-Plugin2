@@ -1,0 +1,35 @@
+# SecretBlueprint 설정 (바꾼 뒤에는 서버를 껐다 켜야 적용돼요)
+
+# 방사능 효과 레벨 (1 = I, 2 = II)
+radiation:
+  wither-level: 2
+  poison-level: 2
+  hunger-level: 2
+  # 방사능 물약을 마셨을 때 걸리는 시간(초)
+  potion-seconds:
+    wither: 15
+    poison: 20
+    hunger: 30
+    nausea: 15
+  # 방사능 화살에 맞았을 때 실제로 걸리는 시간(초)
+  arrow-seconds:
+    wither: 10
+    poison: 15
+    hunger: 20
+    nausea: 10
+
+# 스테로이드: 버프는 오래, 디버프(구속·멀미·어둠)는 짧게 같이 걸려요
+steroid:
+  buff-seconds: 300     # 5분
+  debuff-seconds: 90    # 1분 30초
+  strength-level: 2
+  speed-level: 2
+  resistance-level: 2
+
+# 강화된 돌풍구: 한 번 쓰면 여러 개가 같은 방향으로 일자로 나란히 날아가요
+enhanced-wind-charge:
+  count: 10             # 한 번에 나가는 개수
+  layout: row           # row = 가로로 나란히 / column = 세로로 쌓아서 / queue = 앞뒤로 줄지어
+  spacing: 0.7          # 돌풍구 사이 간격(칸)
+  speed: 1.5            # 날아가는 속도 (기본 돌풍구와 같은 값)
+  cooldown-ticks: 20    # 다시 쓸 수 있을 때까지 시간 (20틱 = 1초)
